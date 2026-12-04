@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Bob-Sandbox/.github/main/profile/banner.png" alt="Bob Sandbox: the home of Bob OS. Managed Bob agents, each in its own sandbox." width="100%">
+  <img src="https://raw.githubusercontent.com/Bob-Sandbox/.github/main/profile/banner.png" alt="Bob Sandbox. The home of Bob OS: an open source managed agent platform for IBM Bob." width="100%">
 </p>
 
 <div align="center">
