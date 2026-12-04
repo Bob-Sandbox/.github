@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Bob-Sandbox/.github/main/profile/bob-os-icon.png" alt="Bob OS: Bob in a hard hat holds a sign with a cloud and a prompt" width="160">
-</p>
-
-<h1 align="center">Bob Sandbox</h1>
-
-<p align="center">
-  <b>The home of Bob OS, an open-source managed agent platform for IBM Bob</b>
+  <img src="https://raw.githubusercontent.com/Bob-Sandbox/.github/main/profile/banner.png" alt="Bob Sandbox: the home of Bob OS. Managed Bob agents, each in its own sandbox." width="100%">
 </p>
 
 <div align="center">
